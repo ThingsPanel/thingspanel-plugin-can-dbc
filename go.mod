@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/can-dbc
+module github.com/ThingsPanel/thingspanel-plugin-can-dbc
 
 go 1.22
 
